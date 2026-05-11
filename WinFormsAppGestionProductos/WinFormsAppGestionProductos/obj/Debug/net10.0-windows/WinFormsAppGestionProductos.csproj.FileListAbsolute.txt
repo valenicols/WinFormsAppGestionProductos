@@ -1,0 +1,17 @@
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.Form1.resources
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.csproj.GenerateResource.cache
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.GeneratedMSBuildEditorConfig.editorconfig
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.AssemblyInfoInputs.cache
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.AssemblyInfo.cs
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.csproj.CoreCompileInputs.cache
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\bin\Debug\net10.0-windows\WinFormsAppGestionProductos.exe
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\bin\Debug\net10.0-windows\WinFormsAppGestionProductos.deps.json
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\bin\Debug\net10.0-windows\WinFormsAppGestionProductos.runtimeconfig.json
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\bin\Debug\net10.0-windows\WinFormsAppGestionProductos.dll
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\bin\Debug\net10.0-windows\WinFormsAppGestionProductos.pdb
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.dll
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\refint\WinFormsAppGestionProductos.dll
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.pdb
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.genruntimeconfig.cache
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\ref\WinFormsAppGestionProductos.dll
+D:\Archivos\VisualStudio Repos\WinFormsAppGestionProductos\WinFormsAppGestionProductos\obj\Debug\net10.0-windows\WinFormsAppGestionProductos.Properties.Resources.resources
